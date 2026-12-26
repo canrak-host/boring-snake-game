@@ -3,17 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore CanRak Games, an independent studio making quick mobile arcade games. Meet our first game, Snake.">
+  <meta name="description" content="Discover CanRak Games, an independent game studio, and play Snake online in your browser. Meet the studio and explore the game lineup.">
   <title>CanRak Games | Small games. Big fun.</title>
+  <link rel="canonical" href="https://canrakgames.top/">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=option12">
   <link rel="stylesheet" href="site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://canrakgames.top/#organization",
+        "name": "CanRak Games",
+        "url": "https://canrakgames.top/",
+        "logo": "https://canrakgames.top/art/canrak-logo.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://canrakgames.top/#website",
+        "name": "CanRak Games",
+        "url": "https://canrakgames.top/",
+        "publisher": { "@id": "https://canrakgames.top/#organization" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="studio" id="top">
   <header class="studio-header">
     <div class="shell nav-row">
       <a class="brand" href="index.html"><img class="brand-logo" src="art/canrak-logo.png?v=option12" alt=""><span>CanRak Games</span></a>
       <nav aria-label="Main navigation">
-        <a href="#games">Games</a><a href="#about">About</a><a href="#updates">Release updates</a>
+        <a href="#games">Games</a><a href="play-snake.html">Play Snake</a><a href="#about">About</a><a href="#updates">Release updates</a>
         <a class="pill purple" href="#games">Explore games <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -35,13 +57,14 @@
       <div class="cards">
         <a class="game-card" href="snake.html">
           <div class="snake-cover"><div><small>CANRAK GAMES / 01</small><strong>SNAKE</strong><small>THE ARCADE CLASSIC</small></div><img src="art/board.svg" alt=""></div>
-          <div class="card-copy"><span class="mini-label">Coming to mobile</span><h3>Snake <span class="arrow">↗</span></h3><p>Eat, grow, and chase your personal best in this pocket-sized arcade classic.</p><span class="card-link">Android · iOS &nbsp; →</span></div>
+          <div class="card-copy"><span class="mini-label">Playable in your browser</span><h3>Snake <span class="arrow">↗</span></h3><p>Steer the snake, eat food to grow, and chase your personal best. Read the game details or jump straight into a round.</p><span class="card-link">Read game details →</span></div>
         </a>
         <div class="game-card future-card">
           <div class="future-cover"><b>What’s next?</b><img src="art/future.svg" alt=""></div>
           <div class="card-copy"><span class="mini-label">Future releases</span><h3>More games to come</h3><p>New games will appear here as they’re announced.</p></div>
         </div>
       </div>
+      <p class="lineup-play"><a class="pill purple" href="play-snake.html">Play Snake in your browser <span aria-hidden="true">↗</span></a></p>
     </section>
     <section class="about" id="about"><div class="shell">
       <span class="eyebrow">02 / About CanRak Games</span>

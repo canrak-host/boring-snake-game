@@ -37,6 +37,7 @@ nav a:hover,.card-link{color:var(--accent)}
 h2{font-size:clamp(32px,4.2vw,62px);font-weight:850}
 .section-heading>p,.section-heading>div{max-width:320px;color:var(--muted);font-size:15px}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lineup-play{margin-top:20px}
 .game-card{border:1px solid #ded7ce;border-radius:17px;overflow:hidden;background:#fbf8f3;transition:transform .18s,filter .18s}
 .snake-cover,.future-cover{height:clamp(140px,19vw,255px);overflow:hidden}
 .snake-cover{background:#15251f;color:#b9ef60;display:flex;align-items:center;justify-content:space-between;padding:20px}
@@ -102,6 +103,11 @@ h2{font-size:clamp(32px,4.2vw,62px);font-weight:850}
 .arc-card{display:flex;align-items:center;gap:20px;padding:18px;border:1px solid #293731;border-radius:15px;background:#14201d}
 .arc-card img,.plus-board{width:42%;border-radius:9px}
 .arc-card p,.arcade .section-heading p,.inside p,.release p{color:var(--muted);font-size:15px}
+.gameplay-gallery{background:#121d19;padding-block:50px}
+.screenshots{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(220px,.75fr);align-items:start;gap:20px}
+.screenshots figure{margin:0;overflow:hidden;border:1px solid #304037;border-radius:12px;background:#0c1212}
+.screenshots img{width:100%;height:auto}
+.screenshots figcaption{padding:12px 15px;color:var(--muted);font-size:13px}
 .plus-board{aspect-ratio:1;background:repeating-linear-gradient(0deg,#223229 0 1px,#19251f 1px 14px);display:grid;place-items:center;color:var(--accent);font-size:40px}
 .inside{background:#121d19;padding-block:50px}
 .inside h2,.release h2{margin-top:10px}
@@ -120,6 +126,7 @@ h2{font-size:clamp(32px,4.2vw,62px);font-weight:850}
   .studio-hero,.arc-hero{padding-block:32px;gap:25px}
   .section-heading,.update-row,.release{align-items:start;flex-direction:column;gap:12px}
   .features{grid-template-columns:1fr;gap:15px}
+  .screenshots{grid-template-columns:1fr}
   .lineup,.shelf,.about{padding-block:35px}
   .ticker span,.arc-ticker span{font-size:8px;letter-spacing:.04em}
   .phone-scene{height:340px;min-height:340px}
