@@ -1,4 +1,4 @@
-/* CanRak Games — standalone browser edition of Snake. */
+/* CanRak Games — standalone browser edition of Boring Snake. */
 (() => {
   "use strict";
   if (customElements.get("canrak-snake")) return;
@@ -8,7 +8,7 @@
   const MAX_WEB_SPEED_TIER = Math.min(6, SPEED_TIER_COUNT - 1);
   const THEME_COLORS = [
     { name: "Red", hue: 0 }, { name: "Orange", hue: 10 }, { name: "Gold", hue: 15 },
-    { name: "Lime", hue: 26 }, { name: "Green", hue: 35 }, { name: "Cyan", hue: 50 },
+    { name: "Lime", hue: 26, rgb: [185, 239, 96] }, { name: "Green", hue: 35 }, { name: "Cyan", hue: 50 },
     { name: "Blue", hue: 60 }, { name: "Purple", hue: 75 }, { name: "Pink", hue: 90 }
   ];
 
@@ -63,11 +63,11 @@
       this.ready = true;
       const root = this.attachShadow({ mode: "open" });
       root.innerHTML = `<style>${styles}</style>
-        <section class="game" aria-label="Snake game">
-          <div class="head"><div class="head-brand"><button class="menu-toggle" id="settingsButton" aria-label="Open settings" aria-expanded="false" aria-controls="settingsPanel"><span></span><span></span><span></span></button><span class="title">▟ CANRAK SNAKE</span></div><div class="stats">
+        <section class="game" aria-label="Boring Snake game">
+          <div class="head"><div class="head-brand"><button class="menu-toggle" id="settingsButton" aria-label="Open settings" aria-expanded="false" aria-controls="settingsPanel"><span></span><span></span><span></span></button><span class="title">▟ BORING SNAKE</span></div><div class="stats">
             <div class="stat">YOUR SCORE<b id="score">0000</b></div><div class="stat">PERSONAL BEST<b id="best">0000</b></div>
           </div></div>
-          <div class="board"><canvas tabindex="0" aria-label="Snake game board"></canvas>
+          <div class="board"><canvas tabindex="0" aria-label="Boring Snake game board"></canvas>
             <div class="overlay"><strong id="message">YOUR NEXT HIGH SCORE AWAITS</strong><span id="submessage">TAP OR SWIPE TO START</span><button class="primary" id="begin">Start game</button><button id="revive" hidden>Revive (0/5)</button></div>
           </div>
           <div class="actions"><button class="primary" id="pause">Start</button><button id="restart">Reset game</button><button id="exit">Exit game</button></div>
@@ -357,6 +357,8 @@
       u.status.textContent = this.state === "over" ? "Final score: " + this.score : "";
     }
     themeRgb() {
+      const selectedTheme = THEME_COLORS.find(theme => theme.hue === this.options.hue);
+      if (selectedTheme && selectedTheme.rgb) return selectedTheme.rgb.map(channel => channel / 255);
       const h = this.options.hue / 100 * 6, x = 1 - Math.abs((h % 2) - 1);
       if (h < 1) return [1,x,0];
       if (h < 2) return [x,1,0];

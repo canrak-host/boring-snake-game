@@ -5,23 +5,26 @@
 	<lastmod>2026-12-26</lastmod>
   </url>
   <url>
-	<loc>https://canrakgames.top/snake.html</loc>
+	<loc>https://canrakgames.top/html/SnakeGame/snake.html</loc>
 	<lastmod>2026-12-26</lastmod>
   </url>
   <url>
-	<loc>https://canrakgames.top/play-snake.html</loc>
+	<loc>https://canrakgames.top/html/SnakeGame/play-snake.html</loc>
 	<lastmod>2026-12-26</lastmod>
   </url>
   <url>
-	<loc>https://canrakgames.top/privacy.html</loc>
+	<loc>https://canrakgames.top/html/home/privacy.html</loc>
 	<lastmod>2026-12-26</lastmod>
   </url>
   <url>
-	<loc>https://canrakgames.top/legal.html</loc>
+	<loc>https://canrakgames.top/html/home/legal.html</loc>
 	<lastmod>2026-12-26</lastmod>
   </url>
   <url>
-	<loc>https://canrakgames.top/terms.html</loc>
+	<loc>https://canrakgames.top/html/home/terms.html</loc>
 	<lastmod>2026-12-26</lastmod>
   </url>
+  <url><loc>https://canrakgames.top/html/SnakeGame/privacy.html</loc></url>
+  <url><loc>https://canrakgames.top/html/SnakeGame/legal.html</loc></url>
+  <url><loc>https://canrakgames.top/html/SnakeGame/terms.html</loc></url>
 </urlset>
