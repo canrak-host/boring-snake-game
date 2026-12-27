@@ -59,9 +59,16 @@
 .policy-breadcrumb a,.policy-index{color:#5734d0}
 .policy-index{border-color:#c9bee5;color:#5734d0}
 .policy-index span{color:#625d70}
-.policy-tabs{background:#fbf8f3;border-color:#e5ded4}
-.policy-tabs a{border-color:#e3ddd3;color:#201c32}
+.policy-tabs{background:transparent;border:0}
+.policy-tabs .shell{padding-block:18px 22px}
+.policy-tabs a{border-color:#c8c0d0;color:#201c32;padding:8px 14px;font-size:13px}
 .policy-tabs a[aria-current="page"]{border-color:#5734d0;background:#5734d0}
+.studio .policy-tabs a[aria-current="page"]:hover{color:#fff}
+.policy-document .policy-hero{padding-block:clamp(22px,2.5vw,34px) clamp(26px,3vw,42px)}
+.policy-document .policy-hero h1{font-size:clamp(36px,4vw,56px);line-height:1.05;margin:0 0 10px;letter-spacing:-.06em}
+.policy-document .policy-breadcrumb{margin:0 0 18px}
+.policy-document .policy-hero-row{align-items:center;gap:24px}
+.policy-document .policy-layout{padding-top:clamp(24px,3vw,40px)}
 .policy-toc{border-color:#e3ddd3;background:#fbf8f3}
 .policy-toc p,.policy-toc a::before{color:#5734d0}
 .policy-toc a{color:#40394d}

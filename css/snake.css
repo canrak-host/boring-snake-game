@@ -76,6 +76,7 @@
 .snake-policy-menu{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .snake-policy-menu a{padding:8px 14px;border:1px solid #304037;border-radius:999px;color:#c2cec6;font-size:13px;font-weight:700}
 .snake-policy-menu a[aria-current="page"]{background:#b9ef60;color:#172218;border-color:#b9ef60}
+.snake-policy-menu a[aria-current="page"]:hover{color:#172218}
 .arc-footer .snake-policy-menu a[aria-current="page"]{color:#172218}
 .snake-menu-row{display:flex;justify-content:flex-start;padding-top:18px}
 .snake-menu-row + .arc-hero{padding-top:22px}
