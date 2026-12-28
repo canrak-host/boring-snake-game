@@ -38,7 +38,6 @@
 .about .section-heading{align-items:start}
 .about h3{font-size:21px;letter-spacing:-.04em;margin-bottom:8px;color:#201c32}
 .features>div{border-color:#c5b9df}
-.features span{color:var(--accent)}
 .features h3{font-size:21px;margin:8px 0}
 .features p{color:var(--muted)}
 .update{background:var(--accent);color:white;padding-block:35px}
@@ -70,14 +69,14 @@
 .policy-document .policy-hero-row{align-items:center;gap:24px}
 .policy-document .policy-layout{padding-top:clamp(24px,3vw,40px)}
 .policy-toc{border-color:#e3ddd3;background:#fbf8f3}
-.policy-toc p,.policy-toc a::before{color:#5734d0}
+.policy-toc p{color:#5734d0}
 .policy-toc a{color:#40394d}
 .policy-toc a:hover,.policy-toc a:focus-visible{background:#e9e0ff;color:#201c32}
 .policy-toc li:first-child a{background:#e9e0ff;color:#392083}
 .policy-content{color:#4f4959}
 .policy-content h2{color:#201c32}
 .policy-content h2:not(:first-of-type),.policy-content nav{border-color:#e3ddd3}
-.policy-content li::marker,.policy-content a,.policy-legal .policy-content h2::before{color:#5734d0}
+.policy-content li::marker,.policy-content a{color:#5734d0}
 .policy-content a{text-decoration-color:#b9a8ed}
 .policy-content strong,.policy-content code{color:#302a3d}
 .policy-content code{background:#e9e3dc}

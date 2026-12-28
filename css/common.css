@@ -22,7 +22,6 @@ h2{font-size:clamp(32px,4.2vw,62px);font-weight:850}
 .ticker span,.arc-ticker span{font-size:10px;font-weight:850;text-transform:uppercase;letter-spacing:.11em}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
 .features>div{border-top:1px solid;padding-top:15px}
-.features span{font-size:10px;font-weight:800}
 .features h3{font-size:21px;margin:8px 0}
 .features p{font-size:14px}
 .footer-row p{font-size:12px}
@@ -55,10 +54,8 @@ h2{font-size:clamp(32px,4.2vw,62px);font-weight:850}
 .policy-layout{display:grid;grid-template-columns:220px minmax(0,1fr);align-items:start;gap:42px;padding-top:36px}
 .policy-toc{position:sticky;top:20px;border:1px solid;border-radius:12px;padding:16px 14px}
 .policy-toc p{margin:0 0 11px;font-size:10px;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
-.policy-toc ol{display:grid;gap:4px;margin:0;padding:0;list-style:none;counter-reset:policy-toc}
-.policy-toc li{counter-increment:policy-toc}
+.policy-toc ol{display:grid;gap:4px;margin:0;padding:0;list-style:none}
 .policy-toc a{display:block;border-radius:5px;padding:6px 7px;font-size:11px;line-height:1.35;text-decoration:none}
-.policy-toc a::before{content:counter(policy-toc,decimal-leading-zero) "  ";font-weight:800}
 .policy-content{min-width:0;max-width:790px;font-size:14px;line-height:1.7}
 .policy-content h2{scroll-margin-top:24px;margin:0;padding:0 0 8px;border:0;font-size:20px;font-weight:800;line-height:1.25;letter-spacing:-.04em}
 .policy-content h2:not(:first-of-type){margin-top:24px;padding-top:19px;border-top:1px solid}
@@ -69,9 +66,6 @@ h2{font-size:clamp(32px,4.2vw,62px);font-weight:850}
 .policy-content a:hover{text-decoration-color:currentColor}
 .policy-content code{border-radius:4px;padding:2px 5px;font-size:.9em}
 .policy-content nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:32px 0 0;padding:16px 0 0;border-top:1px solid}
-.policy-legal .policy-content{counter-reset:legal-section}
-.policy-legal .policy-content h2{display:flex;align-items:baseline;gap:9px}
-.policy-legal .policy-content h2::before{counter-increment:legal-section;content:counter(legal-section,decimal-leading-zero);font-size:10px;font-weight:850;letter-spacing:.08em}
 .policy-footer{border-top:1px solid;padding-block:24px}
 .policy-footer .brand{font-size:19px}
 .policy-footer .brand-logo{width:42px;height:42px}

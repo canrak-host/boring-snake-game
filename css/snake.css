@@ -61,14 +61,13 @@
 .snake-policy .policy-breadcrumb a,.snake-policy .policy-index{color:#b9ef60}
 .snake-policy .policy-index{border-color:#405447}
 .snake-policy .policy-toc{background:#14201d;border-color:#304037}
-.snake-policy .policy-toc p,.snake-policy .policy-toc a::before{color:#b9ef60}
+.snake-policy .policy-toc p{color:#b9ef60}
 .snake-policy .policy-toc a,.snake-policy .policy-content{color:#c2cec6}
 .snake-policy .policy-toc a:hover,.snake-policy .policy-toc a:focus-visible,
 .snake-policy .policy-toc li:first-child a{background:#25372a;color:#eaf5df}
 .snake-policy .policy-content h2,.snake-policy .policy-content strong{color:#f1f5ef}
 .snake-policy .policy-content h2:not(:first-of-type),.snake-policy .policy-content nav{border-color:#304037}
 .snake-policy .policy-content a,.snake-policy .policy-content li::marker,
-.snake-policy.policy-legal .policy-content h2::before{color:#b9ef60}
 .snake-policy .policy-content a{text-decoration-color:#708b48}
 .snake-policy .policy-content code{background:#203027;color:#eaf5df}
 .snake-policy .policy-content .policy-contact{background:#203027;color:#c2cec6}
