@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Discover Boring Snake: eat food, grow your snake, and chase a high score. Learn the controls and play the browser edition free online.">
+  <meta name="description" content="Meet Boring Snake, a pocket-sized take on the arcade classic. Play in your browser, grow your tail, and chase a high score.">
   <title>Boring Snake | CanRak Games</title>
   <link rel="canonical" href="https://canrakgames.top/html/SnakeGame/snake.html">
   <link rel="icon" type="image/png" sizes="48x48" href="../../favicon.png?v=option12">
@@ -11,97 +11,67 @@
   <link rel="stylesheet" href="../../css/snake.css">
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://canrakgames.top/#organization",
-        "name": "CanRak Games",
-        "url": "https://canrakgames.top/"
-      },
-      {
-        "@type": "VideoGame",
-        "@id": "https://canrakgames.top/html/SnakeGame/snake.html#game",
-        "name": "Boring Snake",
-        "url": "https://canrakgames.top/html/SnakeGame/snake.html",
-        "description": "A browser arcade game: steer the snake, eat food to grow, collect bonus coins, and avoid colliding with your own tail.",
-        "genre": "Arcade",
-        "gamePlatform": "Web browser",
-        "image": "https://canrakgames.top/images/board.svg",
-        "publisher": { "@id": "https://canrakgames.top/#organization" }
-      }
+    "@context":"https://schema.org",
+    "@graph":[
+      {"@type":"Organization","@id":"https://canrakgames.top/#organization","name":"CanRak Games","url":"https://canrakgames.top/"},
+      {"@type":"VideoGame","@id":"https://canrakgames.top/html/SnakeGame/snake.html#game","name":"Boring Snake","url":"https://canrakgames.top/html/SnakeGame/snake.html","description":"A browser arcade game: steer the snake, eat food to grow, collect bonus coins, and avoid colliding with your own tail.","genre":"Arcade","gamePlatform":"Web browser","image":"https://canrakgames.top/images/board.svg","publisher":{"@id":"https://canrakgames.top/#organization"}}
     ]
   }
   </script>
 </head>
 <body class="arcade" id="top">
-  <header class="arcade-header"><div class="shell nav-row"><a class="arc-brand" href="../../index.html"><img class="brand-logo" src="../../images/canrak-logo.png?v=option12" alt=""><span>CanRak Games</span></a><nav aria-label="Main navigation"><a href="../../index.html#games">Games</a><a href="#inside">Inside Boring Snake</a><a class="pill dark-pill" href="#release">Boring Snake mobile release →</a></nav></div></header>
-  <main>
-    <div class="shell snake-menu-row">
-      <nav class="snake-policy-menu" aria-label="Boring Snake navigation"><a href="snake.html" aria-current="page">Main</a><a href="privacy.html">Privacy</a><a href="legal.html">Legal</a><a href="terms.html">Terms</a></nav>
+  <header class="arcade-header">
+    <div class="shell nav-row">
+      <a class="arc-brand" href="../../index.html"><img class="brand-logo" src="../../images/canrak-logo.png?v=option12" alt=""><span>CanRak Games</span></a>
+      <nav aria-label="Main navigation"><a href="../../index.html#games">Games</a><a href="#inside">Inside Boring Snake</a><a href="#release">Release plans</a><a class="pill lime nav-play" href="play-snake.html">Play now ↗</a></nav>
     </div>
-    <section class="arc-hero shell">
-      <div><span class="eyebrow dark-badge">✦ Featured game</span><h1>Small games.<br><span>Big scores.</span></h1><p>Meet Boring Snake, a pocket-sized take on the arcade classic. Grab a bite, grow your tail, and see how high you can score.</p><div class="actions"><a class="pill lime" href="play-snake.html">Play in browser ↗</a><a class="pill dark-pill" href="../../index.html#games">Browse games →</a></div></div>
-      <div class="phone-scene"><div class="scene-label">THE POCKET ARCADE <strong>Boring Snake</strong><small>ARCADE CLASSIC</small></div><div class="phone"><div class="phone-top">9:41 <span>▰ ▰</span></div><div class="phone-title">▟ BORING SNAKE</div><div class="score-row"><span>SCORE <b>0000</b></span><span>BEST <b>0000</b></span></div><img src="../../images/board.svg" alt="Illustration of the Boring Snake game board with a growing snake and food"><div class="controls">✦ &nbsp; ▴ &nbsp; ◉<br>◀ &nbsp; ▼ &nbsp; ▶</div><div class="home-bar"></div></div><small class="scene-foot">BROWSER GAME</small></div>
-    </section>
-    <div class="arc-ticker"><div class="shell"><span>Boring Snake</span><b>✦</b><span>Classic arcade</span><b>✦</b><span>Made for mobile</span><b>✦</b><span>Android + iOS</span></div></div>
-    <section class="shell snake-shelf" aria-labelledby="shelf-title">
-      <span class="eyebrow">The lineup</span>
-      <div class="section-heading">
-        <h2 id="shelf-title">The game shelf</h2>
-        <p>Our first game is Boring Snake. This is where you’ll find the next ones, too.</p>
+  </header>
+  <main>
+    <section class="arc-hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow dark-badge">✦ Featured game</span>
+        <h1 id="hero-title">Small games.<br><span>Big scores.</span></h1>
+        <p>Meet Boring Snake, a pocket-sized take on the arcade classic. Grab a bite, grow your tail, and see how high you can score.</p>
+        <div class="actions"><a class="pill lime" href="play-snake.html">Let’s go ↗</a><a class="pill dark-pill" href="../../index.html#games">Browse games →</a></div>
+        <small class="hero-note">No download required</small>
       </div>
-      <div class="snake-shelf-grid">
-        <a class="snake-shelf-card" href="#inside">
-          <div class="shelf-art"><img src="../../images/board.svg" alt=""></div>
-          <div class="shelf-copy">
-            <span class="eyebrow">Featured game</span>
-            <h3>Boring Snake</h3>
-            <p>Eat, grow, and try not to hit your own tail. One more round?</p>
-            <span class="card-link">Inside Boring Snake →</span>
-          </div>
-        </a>
-        <div class="snake-shelf-card future-shelf-card">
-          <div class="shelf-art shelf-placeholder" aria-hidden="true"><span>+</span></div>
-          <div class="shelf-copy">
-            <span class="eyebrow">Future releases</span>
-            <h3>More games to come</h3>
-            <p>New games will join the lineup as they launch.</p>
-          </div>
-        </div>
+      <div class="game-scene" aria-label="Boring Snake browser game preview">
+        <div class="scene-top"><div><span class="eyebrow">Arcade classic</span><strong>Boring Snake</strong></div><div class="scene-score"><span>Score <b>0000</b></span><span>Best <b>0000</b></span></div></div>
+        <img class="scene-board" src="../../images/board.svg" alt="A green snake on a dark grid with food ahead">
+        <div class="scene-bottom"><span>Browser game</span><div class="scene-controls" aria-hidden="true"><b>←</b><b>↑</b><b>↓</b><b>→</b></div></div>
       </div>
     </section>
-    <section class="inside" id="inside"><div class="shell"><span class="eyebrow">How to play</span><h2>Learn the controls</h2><div class="features"><div><h3>Steer the snake</h3><p>Use the arrow keys or WASD, tap the on-screen direction buttons, or swipe across the board. The center button starts, pauses, and resumes a run.</p></div><div><h3>Eat and grow</h3><p>Guide the snake to food to grow and score points. Bonus coins appear during a run and award extra points.</p></div><div><h3>Keep moving</h3><p>The snake wraps around the board edges. Avoid running into your own tail. Open the hamburger menu to adjust speed, board size, and theme; opening settings pauses the game.</p></div></div></div></section>
-        <section class="gameplay-gallery">
-      <div class="shell">
-        <span class="eyebrow">Browser play</span>
-        <div class="section-heading"><h2>Play on desktop or mobile</h2><p>Use a keyboard, touch controls, or swipes to steer.</p></div>
-        <div class="play-previews">
-          <figure class="play-preview desktop-preview">
-            <div class="preview-art" aria-hidden="true">
-              <div class="preview-window">
-                <div class="preview-toolbar"><span>● ● ●</span><b>CanRak Snake</b></div>
-                <div class="preview-desktop-body"><img src="../../images/board.svg" alt=""><div class="preview-keys"><span>↑</span><span>←</span><span>↓</span><span>→</span></div></div>
-              </div>
-            </div>
-            <figcaption><strong>Desktop browser</strong><span>Steer with the arrow keys or WASD.</span></figcaption>
-          </figure>
-          <figure class="play-preview mobile-preview">
-            <div class="preview-art" aria-hidden="true">
-              <div class="preview-phone">
-                <div class="preview-toolbar"><b>CanRak Snake</b></div>
-                <img src="../../images/board.svg" alt="">
-                <div class="preview-touch">▲ &nbsp; ◀ &nbsp; ▶ &nbsp; ▼</div>
-              </div>
-            </div>
-            <figcaption><strong>Mobile browser</strong><span>Tap the direction buttons or swipe on the board.</span></figcaption>
-          </figure>
-        </div>
-        <a class="pill lime gallery-play" href="play-snake.html">Play in browser ↗</a>
+
+    <div class="arc-ticker" aria-label="Game highlights"><div class="shell"><span>Boring Snake</span><b>✦</b><span>Classic arcade</span><b>✦</b><span>Play on the web</span><b>✦</b><span>Mobile + desktop plans</span></div></div>
+
+    <section class="shell ways" aria-labelledby="ways-title">
+      <span class="eyebrow">One game, your way</span>
+      <div class="section-heading"><h2 id="ways-title">Ways to play</h2><p>One arcade game, with browser play today and more ways to play planned.</p></div>
+      <div class="ways-grid">
+        <a class="way-card web-way" href="play-snake.html"><span class="eyebrow">Available now</span><span class="way-icon" aria-hidden="true">↗</span><h3>Web browser</h3><p>Play instantly in your browser with keyboard or touch controls.</p><span class="pill try-play"><span class="dotted-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="4" cy="12" r="1.35"/><circle cx="8" cy="12" r="1.35"/><circle cx="12" cy="12" r="1.35"/><circle cx="16" cy="12" r="1.35"/><circle cx="12" cy="8" r="1.35"/><circle cx="16" cy="4" r="1.35"/><circle cx="12" cy="16" r="1.35"/><circle cx="16" cy="20" r="1.35"/></svg></span><span class="try-label"><span>Try it now</span><span aria-hidden="true">Try it now</span></span></span></a>
+        <div class="way-card compact-way"><span class="way-icon" aria-hidden="true">▯</span><div><span class="eyebrow">Mobile editions</span><h3>Android &amp; iOS</h3><p>Mobile editions are planned for a future release.</p></div><span class="way-arrow" aria-hidden="true">↘</span></div>
+        <div class="way-card compact-way"><span class="way-icon" aria-hidden="true">▣</span><div><span class="eyebrow">Planned</span><h3>Desktop download</h3><p>A downloadable desktop edition is planned for a future release.</p></div><span class="way-arrow" aria-hidden="true">↘</span></div>
       </div>
     </section>
-    <section class="shell release" id="release"><div><span class="eyebrow">Mobile release</span><h2>Boring Snake is coming to mobile</h2><p>Look here for Android and iOS release updates.</p></div><div class="platforms"><span>Google Play<br><b>Android</b></span><span>App Store<br><b>iOS</b></span></div></section>
+
+    <section class="gameplay-gallery" id="play"><div class="shell">
+      <span class="eyebrow">Available now</span>
+      <div class="section-heading"><div><h2>Play in your browser</h2><p>The same game on desktop and mobile. No download needed.</p></div><a class="pill launch-play" href="play-snake.html">Launch game <span class="launch-arrows" aria-hidden="true"><i>›</i><i>›</i><i>›</i></span></a></div>
+      <div class="play-previews">
+        <div class="play-preview"><div class="preview-title"><span class="eyebrow">Desktop controls</span><span class="control-keys" aria-label="W A S D keys"><b>W</b><b>A</b><b>S</b><b>D</b></span></div><strong>Use arrow keys or WASD</strong><p>Steer with either set of keys.</p></div>
+        <div class="play-preview"><div class="preview-title"><span class="eyebrow">Mobile controls</span><span class="control-keys direction-keys" aria-label="Direction buttons"><b>↑</b><b>←</b><b>↓</b><b>→</b></span></div><strong>Swipe or tap to steer</strong><p>Swipe on the board or tap the direction buttons.</p></div>
+      </div>
+      <p class="play-hint">The center button starts, pauses, or resumes your run.</p>
+    </div></section>
+
+    <section class="inside" id="inside"><div class="shell">
+      <span class="eyebrow">How to play</span><h2>Keep the run going</h2>
+      <div class="features"><article><span>Eat</span><h3>Eat and grow</h3><p>Collect food to get longer and score points. Grab bonus coins when they appear.</p></article><article><span>Use the edges</span><h3>Pass through</h3><p>The snake can wrap to the opposite side of the board.</p></article><article><span>Watch your tail</span><h3>Keep moving</h3><p>Turning into your own tail ends the run. Leave yourself room to turn.</p></article></div>
+      <p class="settings-note"><b>Settings</b> Open the game menu to adjust speed, board size, or theme. Settings pause the run.</p>
+    </div></section>
+
+    <section class="shell release" id="release"><div><span class="eyebrow">Platform updates</span><h2>Boring Snake release plans</h2><p>Browser play is available now. Mobile and Desktop editions are coming soon.</p></div><div class="platforms"><span><small>Play now</small><b>Web</b></span><span><small>Coming Soon</small><b>Mobile</b></span><span><small>Coming Soon</small><b>Desktop</b></span></div></section>
   </main>
-  <footer class="arc-footer"><div class="shell footer-row"><a class="arc-brand" href="../../index.html"><img class="brand-logo" src="../../images/canrak-logo.png?v=option12" alt=""><span>CanRak Games</span></a><nav aria-label="Footer"><a href="../../index.html#games">Games</a><a href="../home/privacy.html">Privacy</a><a href="../home/legal.html">Legal</a><a href="../home/terms.html">Terms</a><a href="#top">Back to top ↑</a></nav></div></footer>
+  <footer class="arc-footer"><div class="shell footer-row"><a class="arc-brand" href="../../index.html"><img class="brand-logo" src="../../images/canrak-logo.png?v=option12" alt=""><span>CanRak Games</span></a><nav aria-label="Footer"><a href="../../index.html#games">Games</a><a href="privacy.html">Privacy</a><a href="legal.html">Legal</a><a href="terms.html">Terms</a><a class="back-top" href="#top">Back to top ↑</a></nav></div></footer>
 </body>
 </html>
